@@ -18,7 +18,7 @@ Production AI since Amazon's deep learning days · CTO who tripled a consumer bu
 - **Partner & CTO at Hugly** (2024–2026): co-owned the P&L of a 5M-user consumer platform and took recurring revenue from **US$150K to US$530K+ a month** (US$6M+ ARR) in two years, then sold my stake.
 - **Amazon's AI expertise centre** (2016–2020): led deep learning framework and ML infrastructure work, and cut CI/CD costs from **US$600K to US$150K a month** while scaling to hundreds of daily jobs.
 - **Co-founder of [Aenima Labs](https://aenimalabs.com)**, an AI research lab that began as my INSEAD Global Executive MBA'27 final project. We research agent memory, agent evaluation and persona stability, and publish every experiment with its code, data and paper in [**Science**](https://github.com/aenima-labs/science). Two more projects are open source: [Circumstances](https://github.com/aenima-labs/circumstances), the testing framework behind the experiments, and [Kodama](https://github.com/aenima-labs/kodama), an identity continuity service.
-- Since 2020 I run **Chernov Consulting**: AI platform builds and technology turnarounds for Sony, Verisk Maplecroft and Silicon Valley startups, every client through referrals.
+- Since 2020 I run **Chernov Consulting**: AI platform builds and technology turnarounds for Sony, Verisk Maplecroft and Silicon Valley startups.
 
 ## Current Work
 
